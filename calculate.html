@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <title>calculator</title>
+  </head>
+
+  <body>
+    <div class="calculator">
+      <input type="text" id="display" class="display" />
+
+      <div class="buttons">
+        <button onclick="power(2)">x²</button>
+        <button onclick="power(3)">x³</button>
+        <button onclick="inverse()">1/x</button>
+
+        <button onclick="sin()">sin</button>
+        <button onclick="cos()">cos</button>
+        <button onclick="tan()">tan</button>
+
+        <button class="clear" onclick="clearDisplay()">C</button>
+        <button onclick="deleteLast()">⌫</button>
+        <button onclick="sinh()">sinh</button>
+        <button onclick="cosh()">cosh</button>
+
+        <button class="operator" onclick="append('/')">÷</button>
+        <button class="operator" onclick="append('*')">×</button>
+        <button class="operator" onclick="append('-')">-</button>
+        <button class="operator" onclick="append('+')">+</button>
+
+        <button onclick="sqrt()">√</button>
+        <button onclick="log()">log</button>
+        <button onclick="ln()">ln</button>
+        <button onclick="append('Math.PI')">π</button>
+        <button onclick="append('Math.E')">e</button>
+        <button onclick="append('%')">%</button>
+        <button onclick="factorial()">n!</button>
+        <button onclick="exp()">Exp</button>
+
+        <button onclick="append('(')">(</button>
+        <button onclick="append(')')">)</button>
+
+        <button onclick="append('9')">9</button>
+        <button onclick="append('8')">8</button>
+        <button onclick="append('7')">7</button>
+        <button onclick="append('6')">6</button>
+        <button onclick="append('5')">5</button>
+        <button onclick="append('4')">4</button>
+        <button onclick="append('3')">3</button>
+        <button onclick="append('2')">2</button>
+        <button onclick="append('1')">1</button>
+        <button onclick="append('0')">0</button>
+
+        <button onclick="append('.')">.</button>
+
+        <button class="equal" onclick="calculate()">=</button>
+      </div>
+    </div>
+
+    <link rel="stylesheet" href="./css/style1.css" />
+    <script src="main.js"></script>
+  </body>
+</html>
